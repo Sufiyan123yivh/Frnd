@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>🔥 Official Bhai Roast Page 🔥</title>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;900&family=Bangers&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --fire: #ff4500;
+      --gold: #ffd700;
+      --pink: #ff006e;
+      --purple: #7b2ff7;
+      --dark: #090910;
+      --card: #111125;
+      --accent: #00f5d4;
+      --neon: #39ff14;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--dark);
+      font-family: 'Baloo 2', cursive;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed; inset: 0;
+      background:
+        radial-gradient(ellipse at 15% 40%, rgba(255,69,0,.2) 0%, transparent 55%),
+        radial-gradient(ellipse at 85% 15%, rgba(123,47,247,.22) 0%, transparent 55%),
+        radial-gradient(ellipse at 55% 85%, rgba(255,0,110,.13) 0%, transparent 50%);
+      pointer-events: none; z-index: 0;
+    }
+
+    /* ── FLOATING EMOJIS ── */
+    .floaters { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+    .fl { position: absolute; animation: floatUp linear infinite; opacity: 0; }
+    @keyframes floatUp {
+      0%   { transform: translateY(110vh) rotate(0deg);   opacity: 0; }
+      10%  { opacity: .22; }
+      90%  { opacity: .22; }
+      100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+    }
+
+    /* ── HEADER ── */
+    header { position: relative; z-index: 1; text-align: center; padding: 2.5rem 1rem .6rem; }
+
+    .site-title {
+      font-family: 'Bangers', cursive;
+      font-size: clamp(2.6rem, 9vw, 6.5rem);
+      letter-spacing: 4px;
+      background: linear-gradient(135deg, var(--fire), var(--gold), var(--pink));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: pulseGlow 2s ease-in-out infinite;
+      line-height: 1.1;
+    }
+    @keyframes pulseGlow {
+      0%,100% { filter: drop-shadow(0 0 18px rgba(255,69,0,.55)); }
+      50%      { filter: drop-shadow(0 0 50px rgba(255,215,0,.95)); }
+    }
+
+    .subtitle { font-size: .9rem; letter-spacing: 2px; text-transform: uppercase; color: #666; margin-top: .4rem; }
+    .subtitle span { color: var(--fire); }
+
+    /* ── PROFILE CARD ── */
+    .profile-card {
+      position: relative; z-index: 1;
+      max-width: 400px; margin: 2rem auto;
+      background: linear-gradient(145deg, #111125, #0d0d1e);
+      border: 2px solid rgba(255,215,0,.22);
+      border-radius: 26px; padding: 2rem 1.5rem; text-align: center;
+      box-shadow: 0 0 45px rgba(255,69,0,.13), inset 0 0 30px rgba(123,47,247,.04);
+    }
+    .profile-frame { position: relative; width: 160px; height: 160px; margin: 0 auto 1.2rem; }
+    .profile-frame img {
+      width: 160px; height: 160px; border-radius: 50%;
+      object-fit: cover; object-position: center top;
+      border: 4px solid var(--gold);
+      box-shadow: 0 0 32px rgba(255,215,0,.55);
+      filter: saturate(1.15) contrast(1.05);
+    }
+    .crown {
+      position: absolute; top: -30px; left: 50%; transform: translateX(-50%);
+      font-size: 2.1rem; animation: bob 1.6s ease-in-out infinite;
+    }
+    @keyframes bob {
+      0%,100% { transform: translateX(-50%) translateY(0); }
+      50%      { transform: translateX(-50%) translateY(-7px); }
+    }
+    .fire-ring {
+      position: absolute; bottom: 4px; right: 4px;
+      background: var(--fire); border-radius: 50%;
+      width: 35px; height: 35px; display: grid; place-items: center;
+      font-size: 1.1rem; border: 2px solid #fff;
+      animation: spin 2.5s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .profile-name {
+      font-family: 'Bangers', cursive; font-size: 2.3rem; letter-spacing: 2px;
+      background: linear-gradient(90deg, var(--gold), var(--pink));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    }
+    .profile-aka { color: var(--accent); font-size: .82rem; font-weight: 700; letter-spacing: 1px; margin-bottom: .7rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: .4rem; justify-content: center; margin-top: .7rem; }
+    .tag { background: rgba(255,255,255,.06); border: 1px solid rgba(255,215,0,.18); border-radius: 999px; padding: .2rem .8rem; font-size: .73rem; color: #bbb; }
+
+    /* ── SECTION TITLES ── */
+    .sec-title {
+      position: relative; z-index: 1; text-align: center;
+      font-family: 'Bangers', cursive;
+      font-size: clamp(1.7rem, 5vw, 3rem);
+      letter-spacing: 3px; margin: 2.5rem 0 1.2rem;
+    }
+    .fire-t  { color: var(--fire);   text-shadow: 0 0 20px rgba(255,69,0,.7); }
+    .gold-t  { color: var(--gold);   text-shadow: 0 0 20px rgba(255,215,0,.65); }
+    .pink-t  { color: var(--pink);   text-shadow: 0 0 20px rgba(255,0,110,.65); }
+    .neon-t  { color: var(--neon);   text-shadow: 0 0 20px rgba(57,255,20,.65); }
+    .acc-t   { color: var(--accent); text-shadow: 0 0 20px rgba(0,245,212,.6); }
+
+    /* ── ROAST CARDS ── */
+    .roast-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.1rem; max-width: 880px; margin: 0 auto 2rem; padding: 0 1rem;
+      position: relative; z-index: 1;
+    }
+    .rc {
+      background: linear-gradient(145deg, #111125, #0d0d22);
+      border-radius: 18px; padding: 1.3rem 1.1rem;
+      border-left: 4px solid var(--fire);
+      position: relative; overflow: hidden;
+      transition: transform .3s, box-shadow .3s; cursor: default;
+    }
+    .rc:hover { transform: translateY(-5px) scale(1.02); }
+    .rc::before {
+      content: attr(data-n); position: absolute; top: -12px; right: 8px;
+      font-family: 'Bangers', cursive; font-size: 5rem;
+      color: rgba(255,255,255,.03); line-height: 1; pointer-events: none;
+    }
+    .rc:nth-child(1):hover { box-shadow: 0 14px 38px rgba(255,69,0,.3); }
+    .rc:nth-child(2) { border-left-color: var(--pink); }
+    .rc:nth-child(2):hover { box-shadow: 0 14px 38px rgba(255,0,110,.3); }
+    .rc:nth-child(3) { border-left-color: var(--purple); }
+    .rc:nth-child(3):hover { box-shadow: 0 14px 38px rgba(123,47,247,.3); }
+    .rc:nth-child(4) { border-left-color: var(--accent); }
+    .rc:nth-child(4):hover { box-shadow: 0 14px 38px rgba(0,245,212,.22); }
+    .rc:nth-child(5) { border-left-color: var(--gold); }
+    .rc:nth-child(5):hover { box-shadow: 0 14px 38px rgba(255,215,0,.28); }
+    .rc:nth-child(6) { border-left-color: var(--neon); }
+    .rc:nth-child(6):hover { box-shadow: 0 14px 38px rgba(57,255,20,.25); }
+
+    .rc-emoji { font-size: 1.8rem; margin-bottom: .5rem; display: block; }
+    .rc-text  { font-size: .93rem; line-height: 1.72; color: #ddd; font-weight: 600; }
+    .rc-text em { color: var(--gold); font-style: normal; font-weight: 900; }
+
+    /* ── RANDOM ROAST ── */
+    .random-section {
+      position: relative; z-index: 1;
+      max-width: 580px; margin: 0 auto 3rem; padding: 0 1rem; text-align: center;
+    }
+    .rand-box {
+      background: linear-gradient(145deg, #111125, #0d0d22);
+      border: 2px dashed rgba(255,69,0,.4); border-radius: 20px;
+      padding: 1.8rem 1.4rem; margin-bottom: 1.4rem;
+      min-height: 110px; display: flex; align-items: center; justify-content: center;
+      transition: all .4s;
+    }
+    .rand-box.lit { border-color: var(--gold); box-shadow: 0 0 30px rgba(255,215,0,.28); }
+    #randText { font-size: 1.05rem; font-weight: 700; color: #fff; line-height: 1.68; }
+    .fadeUp { animation: fadeUp .4s ease; }
+    @keyframes fadeUp { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
+
+    .btn {
+      font-family: 'Bangers', cursive; font-size: 1.35rem; letter-spacing: 2px;
+      padding: .85rem 2.2rem; border: none; border-radius: 999px;
+      cursor: pointer; transition: transform .2s, box-shadow .2s; margin: .3rem;
+    }
+    .btn:hover  { transform: scale(1.08); }
+    .btn:active { transform: scale(.95); }
+    .btn-fire   { background: linear-gradient(135deg, var(--fire), var(--pink)); color: #fff; box-shadow: 0 6px 22px rgba(255,69,0,.5); }
+    .btn-purple { background: linear-gradient(135deg, var(--purple), var(--pink)); color: #fff; box-shadow: 0 6px 22px rgba(123,47,247,.5); }
+    .btn-neon   { background: linear-gradient(135deg, #00b37a, var(--neon)); color: #000; box-shadow: 0 6px 22px rgba(57,255,20,.4); }
+
+    /* ── MEME BLOCK ── */
+    .meme-section {
+      position: relative; z-index: 1;
+      max-width: 420px; margin: 0 auto 3rem; padding: 0 1rem; text-align: center;
+    }
+    .meme-wrap {
+      background: #111; border-radius: 20px; overflow: hidden;
+      border: 3px solid rgba(255,215,0,.35);
+      box-shadow: 0 0 42px rgba(255,215,0,.12);
+      position: relative;
+    }
+    .meme-wrap img {
+      width: 100%; max-height: 340px;
+      object-fit: cover; object-position: center top;
+      display: block; filter: contrast(1.07) saturate(1.1);
+    }
+    .meme-top, .meme-bot {
+      position: absolute; width: 100%; text-align: center;
+      font-family: 'Bangers', cursive;
+      font-size: clamp(1.2rem, 4.2vw, 1.85rem);
+      letter-spacing: 2px; color: #fff;
+      text-shadow: -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000, 2px 2px 0 #000, 0 0 14px rgba(255,215,0,.55);
+      padding: 0 .7rem; line-height: 1.25;
+    }
+    .meme-top { top: 10px; }
+    .meme-bot { bottom: 10px; }
+
+    /* ── ROAST METER ── */
+    .meter-section {
+      position: relative; z-index: 1;
+      max-width: 470px; margin: 0 auto 3rem; padding: 0 1rem;
+    }
+    .meter-card {
+      background: linear-gradient(145deg, #111125, #0d0d22);
+      border-radius: 20px; padding: 1.7rem;
+      border: 1px solid rgba(255,255,255,.05);
+    }
+    .mi { margin-bottom: 1.15rem; }
+    .mi:last-child { margin-bottom: 0; }
+    .mi-label { display: flex; justify-content: space-between; font-size: .82rem; font-weight: 700; color: #ccc; margin-bottom: .35rem; }
+    .mi-bar { height: 11px; background: rgba(255,255,255,.07); border-radius: 999px; overflow: hidden; }
+    .mi-fill { height: 100%; border-radius: 999px; animation: fill 1.7s ease-out forwards; width: 0; }
+    @keyframes fill { to { width: var(--w); } }
+
+    /* ── CERTIFICATE ── */
+    .cert-section {
+      position: relative; z-index: 1;
+      max-width: 480px; margin: 0 auto 3rem; padding: 0 1rem;
+    }
+    .cert-card {
+      background: linear-gradient(145deg, #0d0d1e, #111125);
+      border: 3px solid var(--gold); border-radius: 22px; padding: 2rem; text-align: center;
+      box-shadow: 0 0 38px rgba(255,215,0,.18), inset 0 0 30px rgba(255,215,0,.03);
+    }
+    .cert-badge  { font-size: 1.1rem; letter-spacing: 2px; color: var(--gold); text-transform: uppercase; margin-bottom: .4rem; font-weight: 900; }
+    .cert-title  { font-family: 'Bangers', cursive; font-size: 2rem; color: #fff; letter-spacing: 2px; }
+    .cert-name   { font-family: 'Bangers', cursive; font-size: 2.5rem; color: var(--pink); letter-spacing: 2px; margin: .5rem 0; text-shadow: 0 0 20px rgba(255,0,110,.5); }
+    .cert-body   { font-size: .87rem; color: #aaa; line-height: 1.85; }
+    .cert-seal   { font-size: 3rem; margin: .9rem 0 .4rem; }
+    .cert-sign   { font-size: .75rem; color: #555; margin-top: .5rem; }
+
+    /* ── SHARE CARD ── */
+    .share-section {
+      position: relative; z-index: 1;
+      max-width: 480px; margin: 0 auto 3rem; padding: 0 1rem; text-align: center;
+    }
+    .share-card {
+      background: linear-gradient(145deg, #111125, #0d0d22);
+      border: 2px solid rgba(57,255,20,.2); border-radius: 20px; padding: 1.8rem;
+      box-shadow: 0 0 25px rgba(57,255,20,.08);
+    }
+    .share-card p { font-size: 1rem; color: #bbb; margin-bottom: 1rem; line-height: 1.6; }
+
+    footer {
+      position: relative; z-index: 1;
+      text-align: center; padding: 2rem 1rem 3.5rem;
+      color: #333; font-size: .8rem;
+    }
+    footer span { color: var(--fire); }
+
+    @media (max-width: 480px) { .roast-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+<div class="floaters" id="floaters"></div>
+
+<!-- ══════════════ HEADER ══════════════ -->
+<header>
+  <h1 class="site-title">🔥 Official Bhai Roast Page 🔥</h1>
+  <p class="subtitle">Pyaar se banaya — <span>Mercy bilkul nahi diya</span> 💀</p>
+</header>
+
+<!-- ══════════════ PROFILE ══════════════ -->
+<div class="profile-card">
+  <div class="profile-frame">
+    <span class="crown">👑</span>
+
+    <!--
+      ╔══════════════════════════════════════════════════╗
+      ║  BHAI YAHAN APNI IMAGE KA BASE64 DAALO!         ║
+      ║                                                  ║
+      ║  Steps:                                          ║
+      ║  1. Google karo "image to base64 converter"     ║
+      ║  2. Apni photo upload karo                       ║
+      ║  3. Jo base64 aaye wo copy karo                  ║
+      ║  4. Neeche src="data:image/jpeg;base64,YOUR_BASE64_HERE"  ║
+      ║     mein YOUR_BASE64_HERE ki jagah paste karo   ║
+      ╚══════════════════════════════════════════════════╝
+    -->
+<img
+  id="myImg"
+  alt="Bhai Sahab"
+  style="max-width:100%;"
+  onerror="this.style.background='linear-gradient(135deg,#ff4500,#7b2ff7)';this.style.display='flex'"
+/>
+
+<script>
+fetch("base64.txt")
+  .then(res => res.text())
+  .then(data => {
+    // remove extra spaces/newlines
+    data = data.trim();
+
+    // set image src
+    document.getElementById("myImg").src = "data:image/jpeg;base64," + data;
+  })
+  .catch(err => {
+    console.error("Error loading base64:", err);
+  });
+</script>
+
+    <div class="fire-ring">🔥</div>
+  </div>
+  <div class="profile-name">Bhai Sahab™</div>
+  <div class="profile-aka">A.K.A. "Duniya Ka No.1 Late Aane Wala Lafanga"</div>
+  <div class="tags">
+    <span class="tag">⏰ Late King</span>
+    <span class="tag">📱 Scroll Addict</span>
+    <span class="tag">💤 Neend Maharaj</span>
+    <span class="tag">🍕 Free Food Specialist</span>
+    <span class="tag">🧠 Bakwaas PhD</span>
+  </div>
+</div>
+
+<!-- ══════════════ ROAST CARDS ══════════════ -->
+<h2 class="sec-title fire-t">💀 Teri Band Baji — Certificate Ke Saath 💀</h2>
+<div class="roast-grid">
+
+  <div class="rc" data-n="1">
+    <span class="rc-emoji">⏰</span>
+    <p class="rc-text">
+      Saale tera <em>"5 minute mein aata hoon"</em> sun ke ghadi ne bhi resign kar diya! Boli —
+      "Bhai ke time zone mein kaam nahi karti main!" Tera shadow bhi tujhse 2 ghante pehle pahunch jaata hai yaar.
+      Punctuality teri dushman hai — BC kabhi time pe aaya hai kya zindagi mein? 😂💀
+    </p>
+  </div>
+
+  <div class="rc" data-n="2">
+    <span class="rc-emoji">📱</span>
+    <p class="rc-text">
+      Harami, teri phone screen pe itni ungliyaan padti hain ki mobile bhi harassment case daakhil karne wala tha!
+      24/7 online rehta hai, lekin bhai ke WhatsApp message ka reply — <em>"Sorry yaar, busy tha!"</em>
+      Busy tha reels dekhne mein na? Chhod nahi sakata tu phone ko, ullu ke patthe? 😭📱
+    </p>
+  </div>
+
+  <div class="rc" data-n="3">
+    <span class="rc-emoji">💤</span>
+    <p class="rc-text">
+      Yaar teri neend ka schedule dekh ke Kumbhkaran ne bhi resign kar diya aur bola —
+      <em>"Yeh mujhse bhi bada case hai bhai!"</em> Alarm bajta hai → snooze → alarm bajta hai → snooze →
+      alarm delete. Bhai dopahar 2 baje uthna "subah uthna" count karta hai kya tere liye? Kamina! 😴💀
+    </p>
+  </div>
+
+  <div class="rc" data-n="4">
+    <span class="rc-emoji">🍕</span>
+    <p class="rc-text">
+      Khana order karte waqt tera confidence dekho — jaise Zomato ka baap ho! Lekin bill aate hi Thanos wala
+      snap maarta hai — gayab! Bhai teri pocket mein hawa rehti hai ya sirf excuses?
+      <em>"Agle baar pakka deta hoon"</em> — yeh agle baar kabhi aata hi nahi, harami! 😆💸
+    </p>
+  </div>
+
+  <div class="rc" data-n="5">
+    <span class="rc-emoji">📚</span>
+    <p class="rc-text">
+      Exam 3 ghante baad hai aur tu reels scroll kar raha hai — bhai yeh kaunsi revision strategy hai?
+      Tera dimag sirf Instagram algorithm ko jaanta hai, syllabus ko nahi, kutte!
+      Notes — <em>"kal se pakka!"</em> Tera kal kabhi aata hi nahi saale. Roj ka drama hai yeh. 💀😭
+    </p>
+  </div>
+
+  <div class="rc" data-n="6">
+    <span class="rc-emoji">🧠</span>
+    <p class="rc-text">
+      Plan banane mein tu Elon Musk se aage hai — visionary bilkul! Execute karne mein?
+      Bhai teri planning sun ke Google Calendar ne therapy lena shuru kar diya.
+      Plan A: Sona. Plan B: Zyada sona. Emergency: Netflix. Backup: <em>"yaar mood nahi tha!"</em>
+      Kya life hai teri saale, kamina kahin ka! 🤦🔥
+    </p>
+  </div>
+
+</div>
+
+<!-- ══════════════ RANDOM ROAST ══════════════ -->
+<h2 class="sec-title gold-t">🎲 Random Roast — Ek Aur Thapad 🎲</h2>
+<div class="random-section">
+  <div class="rand-box" id="randBox">
+    <p id="randText">Button dabao aur toot jaao bhai... 🔥</p>
+  </div>
+  <button class="btn btn-fire" onclick="fireRoast()">🔥 EK AUR MAAR BHAI 🔥</button>
+</div>
+
+<!-- ══════════════ MEME BLOCK ══════════════ -->
+<h2 class="sec-title pink-t">🐸 Bhai Ka Meme Corner 🐸</h2>
+<div class="meme-section">
+  <div class="meme-wrap">
+    <!-- Same image as above - replace YOUR_BASE64_HERE -->
+<img
+  id="memeImg"
+  alt="Meme Bhai"
+  style="max-width:100%;"
+  onerror="this.style.minHeight='280px';this.style.background='linear-gradient(135deg,#1a1a2e,#16213e)'"
+/>
+
+<script>
+fetch("base64.txt")
+  .then(res => res.text())
+  .then(data => {
+    data = data.trim(); // clean spaces/newlines
+    document.getElementById("memeImg").src =
+      "data:image/jpeg;base64," + data;
+  })
+  .catch(() => {
+    document.getElementById("memeImg").style.minHeight = "280px";
+  });
+</script>
+    <div class="meme-top" id="memeTop">Dosto ne bola: "Time pe aa"</div>
+    <div class="meme-bot" id="memeBot">Main: 2 ghante late, full swag 😎</div>
+  </div>
+  <br/>
+  <button class="btn btn-purple" onclick="changeMeme()">🔄 Naya Meme Banao</button>
+</div>
+
+<!-- ══════════════ ROAST METER ══════════════ -->
+<h2 class="sec-title fire-t">📊 Bhai Ka Official Roast Meter 📊</h2>
+<div class="meter-section">
+  <div class="meter-card">
+    <div class="mi">
+      <div class="mi-label"><span>⏰ Late Aane Ka Talent</span><span>99%</span></div>
+      <div class="mi-bar"><div class="mi-fill" style="--w:99%;background:linear-gradient(90deg,var(--fire),var(--gold))"></div></div>
+    </div>
+    <div class="mi">
+      <div class="mi-label"><span>📱 Phone Pe Chipakna</span><span>97%</span></div>
+      <div class="mi-bar"><div class="mi-fill" style="--w:97%;background:linear-gradient(90deg,var(--pink),var(--purple))"></div></div>
+    </div>
+    <div class="mi">
+      <div class="mi-label"><span>💤 Neend Ka Dedication</span><span>100%</span></div>
+      <div class="mi-bar"><div class="mi-fill" style="--w:100%;background:linear-gradient(90deg,var(--accent),var(--purple))"></div></div>
+    </div>
+    <div class="mi">
+      <div class="mi-label"><span>🍕 Free Food Khaana</span><span>95%</span></div>
+      <div class="mi-bar"><div class="mi-fill" style="--w:95%;background:linear-gradient(90deg,var(--gold),var(--fire))"></div></div>
+    </div>
+    <div class="mi">
+      <div class="mi-label"><span>📚 Padhai Ka Keeda</span><span>4%</span></div>
+      <div class="mi-bar"><div class="mi-fill" style="--w:4%;background:linear-gradient(90deg,var(--neon),var(--accent))"></div></div>
+    </div>
+    <div class="mi">
+      <div class="mi-label"><span>😂 Roast Tolerate Karna</span><span>2%</span></div>
+      <div class="mi-bar"><div class="mi-fill" style="--w:2%;background:linear-gradient(90deg,var(--pink),var(--fire))"></div></div>
+    </div>
+    <div class="mi">
+      <div class="mi-label"><span>💸 Bill Bharna</span><span>1%</span></div>
+      <div class="mi-bar"><div class="mi-fill" style="--w:1%;background:linear-gradient(90deg,var(--purple),var(--pink))"></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ CERTIFICATE ══════════════ -->
+<h2 class="sec-title acc-t">🏆 Official Roast Certificate 🏆</h2>
+<div class="cert-section">
+  <div class="cert-card">
+    <div class="cert-badge">🔥 Roast Republic of India 🔥</div>
+    <div class="cert-title">Yeh Praman Patra Diya Jaata Hai</div>
+    <div class="cert-seal">👑</div>
+    <div class="cert-name">Bhai Sahab™</div>
+    <div class="cert-body">
+      Ko baakayda aur poori tarah se <strong style="color:var(--gold)">Duniya Ka Sabse Bada Lafanga</strong> ghoshit kiya jaata hai.<br/><br/>
+      Yeh insan:<br/>
+      ✅ Kabhi time pe nahi aaya<br/>
+      ✅ Bill hamesha "agle baar" bharta hai<br/>
+      ✅ Neend ko apna religion maanta hai<br/>
+      ✅ "5 minute" ka matlab 2 ghante hota hai<br/>
+      ✅ Reels dekh ke exam paas karna chahta hai<br/><br/>
+      <em style="color:var(--pink)">Phir bhi... sabse pyaara dost hai yeh kamina! 💀❤️</em>
+    </div>
+    <div class="cert-seal">🔥</div>
+    <div class="cert-sign">— Signed by: Roast Committee, Bakwaas Department —</div>
+  </div>
+</div>
+
+<!-- ══════════════ SHARE ══════════════ -->
+<h2 class="sec-title neon-t">📤 Bhai Ko Bhejo — Dekhte Hain Reaction 📤</h2>
+<div class="share-section">
+  <div class="share-card">
+    <p>
+      Yeh roast page bhai ko share karo aur dekhte hain kaun zyada rota hai —
+      <strong style="color:var(--gold)">bhai ya uski neend!</strong> 💀<br/>
+      Dost hain toh roast toh banta hai na, harami! 🔥
+    </p>
+    <button class="btn btn-neon" onclick="shareIt()">📤 Bhai Ko Bhejo Abhi!</button>
+  </div>
+</div>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer>
+  Banaya gaya pyaar se — Jalaaya gaya puri taaqat se 🔥<br/>
+  <span>© 2026 Roast Republic</span> — Koi bura na maane, yaar hai toh roast banta hai! 💀
+</footer>
+
+<script>
+  /* ── Floating Emojis ── */
+  const emojis = ['🔥','💀','😂','🤣','💯','⏰','😭','🤦','👑','😎','💸','🍕','💤','📱','🧠'];
+  const container = document.getElementById('floaters');
+  for (let i = 0; i < 20; i++) {
+    const el = document.createElement('div');
+    el.className = 'fl';
+    el.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+    el.style.cssText = `
+      left: ${Math.random() * 100}vw;
+      font-size: ${1.2 + Math.random() * 2}rem;
+      animation-duration: ${8 + Math.random() * 14}s;
+      animation-delay: ${Math.random() * 12}s;
+    `;
+    container.appendChild(el);
+  }
+
+  /* ── Random Roasts Pool (Hinglish + Full Slangs) ── */
+  const roasts = [
+    "Saale tera 'abhi aata hoon' aur 'thodi der mein' — dono ka matlab Google Translate bhi nahi jaanta! Matlab hai: KABHI NAHI. Ghadi bhi teri baat sun ke apna kaam chhod ke so jaati hai, harami! 💀",
+    "Teri neend ka dedication dekh ke Olympic committee ne medal dene ka socha tha — phir realize kiya yeh toh performance hi nahi, asli life hai tere liye, kutte! 😴🥇",
+    "Bhai ka WiFi password yaad hai, dost ka birthday nahi — priorities dekho is kameenat ki! Itni important cheezein bhool jaata hai aur reels? Ek bhi nahi miss hoti, harami! 📱💀",
+    "Plan banane mein World Champion hai saala — execute karne mein? Bhai ki to-do list mein pehla kaam hota hai 'to-do list banana' aur woh bhi nahi hota, ullu ke patthe! 📋",
+    "Bhai ka alarm: 6AM — snooze. 6:10AM — snooze. 6:20AM — band karo yaar. 2PM — 'subah ho gayi?' Kamina kahin ka, yeh kaunsa time management hai? ⏰😭",
+    "WhatsApp pe 'typing...' ata hai, phir chala jaata hai — 5 baar. Phir koi message nahi. Classic Ghost Mode, saale! Tu message karta nahi, bas type karke darr jaata hai kya? 👻📱",
+    "Bhai ke sapne bade hain — execution zero. 'Kal se gym jaaunga', 'kal se padhunga', 'kal se time pe aaunga' — tera 'kal' aata hi nahi bhai, band kar yeh drama kameenat! 💪😂",
+    "Exam ke din 3 baje tak Netflix — phir 'neend nahi aayi yaar!' Tujhe neend kyun aayegi harami, tu to series complete kar raha tha na raat bhar? Phir result pe rona mat! 📚💀",
+    "Dost milne bulata hai 5 baje, aata hai 8 baje — aur entry bhi full confidence se karta hai. Na sorry, na explanation. Saala seedha aake bolta hai 'kya hua?' Teri audacity toh dekho, kamina! 👑",
+    "Teri pocket aur teri battery — dono hamesha zero pe hoti hain exactly jab zaroorat ho. Coincidence nahi hai yaar, yeh skill hai tujhe! Pure kameenat ki skill! 💸🔋",
+    "Bhai productivity quote padhta hai Instagram pe, screenshot karta hai, story pe dalta hai — aur phir so jaata hai. Motivational speaker ban gaya saala bina ek kaam kiye! 🤦",
+    "Tu itna procrastinate karta hai ki 'kal se pakka' tune 2019 mein bola tha — 2024 aa gaya, kal abhi nahi aaya, kutte! Tera kal toh kisi aur ki zindagi mein aayega! 📅💀",
+    "Bhai free food ki smell 5 km door se pakad leta hai — bill ka time? Hawa mein ghul jaata hai saala, Thanos snap se bhi fast! Teri sixth sense sirf free khane ke liye hai, harami! 🍕",
+    "Teri zindagi ka motto: 'sochenge baad mein'. Job? Baad mein. Gym? Baad mein. Call back? Baad mein. Kabr mein bhi likh dena — 'yahan woh so raha hai jo sab kuch BAAD MEIN karne wala tha!' 💀😂",
+    "Bhai itni baar 'bas ek minute' bolta hai ki minute ne bhi tujhse dosti tod li aur bola — 'main tere liye kuch nahi kar sakta kameenat, tu mujhe manipulate karta hai!' ⏱️🔥",
+  ];
+
+  let lastIdx = -1;
+  function fireRoast() {
+    let idx;
+    do { idx = Math.floor(Math.random() * roasts.length); } while (idx === lastIdx);
+    lastIdx = idx;
+    const box  = document.getElementById('randBox');
+    const text = document.getElementById('randText');
+    box.classList.add('lit');
+    text.classList.remove('fadeUp');
+    void text.offsetWidth;
+    text.classList.add('fadeUp');
+    text.textContent = roasts[idx];
+  }
+
+  /* ── Meme Changer ── */
+  const memeTops = [
+    "Dosto ne bola: 'Time pe aa'",
+    "Exam kal hai",
+    "Subah 6 baje uthna tha",
+    "Productive rehna tha aaj",
+    "Diet start karni thi aaj",
+    "'Kal se pakka' — tune 2019 mein",
+    "Bill teri baari tha",
+    "Reply karna tha message ka",
+  ];
+  const memeBots = [
+    "Main: 2 ghante late, full swag 😎",
+    "Main: 3 baje reels dekh raha hoon 💀",
+    "Main: dopahar 2 baje 'good morning' 😭",
+    "Main at 11PM: chalein kal se bhai 🙃",
+    "3 pizza baad: 'kal se pakka' 🍕",
+    "Abhi 2024 mein bhi kal nahi aaya 😂",
+    "Thanos snap — gayab ho gaya harami 💸",
+    "'Typing...' .......... seen. Bas. 👻",
+  ];
+  let memeIdx = 0;
+  function changeMeme() {
+    memeIdx = (memeIdx + 1) % memeTops.length;
+    document.getElementById('memeTop').textContent = memeTops[memeIdx];
+    document.getElementById('memeBot').textContent = memeBots[memeIdx];
+  }
+
+  /* ── Share ── */
+  function shareIt() {
+    if (navigator.share) {
+      navigator.share({
+        title: '🔥 Bhai Ka Official Roast Page',
+        text: 'Bhai teri band baj gayi — check kar! 💀🔥',
+        url: window.location.href
+      });
+    } else {
+      navigator.clipboard.writeText(window.location.href);
+      alert('Link copy ho gaya! Bhai ko bhejo aur dekhte hain reaction 💀🔥');
+    }
+  }
+</script>
+</body>
+</html>
